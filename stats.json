@@ -1,6 +1,6 @@
 {
   "callsign": "TA1CCM",
-  "updated_utc": "2026-12-13T04:25:14+00:00",
+  "updated_utc": "2026-12-13T21:34:06+00:00",
   "activator": {
     "activations": 56,
     "parks": 22,
@@ -12,8 +12,8 @@
     "qsos": 6122
   },
   "hunter": {
-    "parks": 426,
-    "qsos": 557
+    "parks": 427,
+    "qsos": 558
   },
   "awards": 21,
   "endorsements": 34
